@@ -1,0 +1,43 @@
+{
+  "_note": "Simplified, configurable mappings for demonstration. Validate against the official standards before relying on them.",
+  "BRSR": {"name": "BRSR (SEBI)", "disclosures": [
+    {"id": "BRSR-P6-E1", "title": "Total energy consumption", "metrics": ["energy_consumption"]},
+    {"id": "BRSR-P6-E3", "title": "Water consumption", "metrics": ["water_consumption"]},
+    {"id": "BRSR-P6-E7", "title": "Scope 1 emissions", "metrics": ["scope1_emissions"]},
+    {"id": "BRSR-P6-E7b", "title": "Scope 2 emissions", "metrics": ["scope2_location", "scope2_market", "scope2_emissions"]},
+    {"id": "BRSR-P6-E9", "title": "Waste generated", "metrics": ["waste_generated"]},
+    {"id": "BRSR-P5-S1", "title": "Workforce gender diversity", "metrics": ["female_employees_pct"]},
+    {"id": "BRSR-P3-S2", "title": "Lost-time injuries", "metrics": ["lost_time_injuries"]},
+    {"id": "BRSR-P1-G1", "title": "Board independence", "metrics": ["board_independent_pct"]},
+    {"id": "BRSR-P6-E7c", "title": "Scope 3 emissions", "metrics": ["scope3_emissions"], "applies_if": "scope3_material"}]},
+  "GRI": {"name": "GRI Standards", "disclosures": [
+    {"id": "GRI 302-1", "title": "Energy consumption within the organization", "metrics": ["energy_consumption"]},
+    {"id": "GRI 303-5", "title": "Water consumption", "metrics": ["water_consumption"]},
+    {"id": "GRI 305-1", "title": "Direct (Scope 1) GHG emissions", "metrics": ["scope1_emissions"]},
+    {"id": "GRI 305-2", "title": "Energy indirect (Scope 2) GHG emissions", "metrics": ["scope2_location", "scope2_market", "scope2_emissions"]},
+    {"id": "GRI 305-3", "title": "Other indirect (Scope 3) GHG emissions", "metrics": ["scope3_emissions"], "applies_if": "scope3_material"},
+    {"id": "GRI 306-3", "title": "Waste generated", "metrics": ["waste_generated"]},
+    {"id": "GRI 405-1", "title": "Diversity of employees", "metrics": ["female_employees_pct"]},
+    {"id": "GRI 403-9", "title": "Work-related injuries", "metrics": ["lost_time_injuries"]},
+    {"id": "GRI 2-9", "title": "Governance structure (independence)", "metrics": ["board_independent_pct"]}]},
+  "IFRS_S1": {"name": "IFRS S1", "disclosures": [
+    {"id": "S1.GOV", "title": "Governance oversight (board independence)", "metrics": ["board_independent_pct"]},
+    {"id": "S1.MET", "title": "Metrics: GHG emissions", "metrics": ["scope1_emissions"]}]},
+  "IFRS_S2": {"name": "IFRS S2", "disclosures": [
+    {"id": "S2.29a-i", "title": "Scope 1 GHG emissions", "metrics": ["scope1_emissions"]},
+    {"id": "S2.29a-ii", "title": "Scope 2 GHG emissions", "metrics": ["scope2_location", "scope2_market", "scope2_emissions"]},
+    {"id": "S2.29a-iii", "title": "Scope 3 GHG emissions", "metrics": ["scope3_emissions"], "applies_if": "scope3_material"}]},
+  "ESRS": {"name": "ESRS", "disclosures": [
+    {"id": "E1-5", "title": "Energy consumption and mix", "metrics": ["energy_consumption"]},
+    {"id": "E1-6a", "title": "Gross Scope 1 GHG emissions", "metrics": ["scope1_emissions"]},
+    {"id": "E1-6b", "title": "Gross Scope 2 (location and market)", "metrics": ["scope2_location", "scope2_market"], "strict_all": true},
+    {"id": "E1-6c", "title": "Gross Scope 3 GHG emissions", "metrics": ["scope3_emissions"], "applies_if": "scope3_material"},
+    {"id": "E3-4", "title": "Water consumption", "metrics": ["water_consumption"]},
+    {"id": "E5-5", "title": "Waste generated", "metrics": ["waste_generated"]},
+    {"id": "S1-6", "title": "Characteristics of employees", "metrics": ["total_employees"]},
+    {"id": "S1-14", "title": "Health and safety", "metrics": ["lost_time_injuries"]}]},
+  "GHG_PROTOCOL": {"name": "GHG Protocol Corporate Standard", "disclosures": [
+    {"id": "GHG-S1", "title": "Scope 1 emissions", "metrics": ["scope1_emissions"]},
+    {"id": "GHG-S2", "title": "Scope 2 dual reporting (location AND market)", "metrics": ["scope2_location", "scope2_market"], "strict_all": true},
+    {"id": "GHG-S3", "title": "Scope 3 emissions", "metrics": ["scope3_emissions"], "applies_if": "scope3_material"}]}
+}

@@ -1,0 +1,11 @@
+{
+  "version": "EF-2026.1-illustrative",
+  "warning": "ILLUSTRATIVE DEFAULTS. Replace with current official factors (e.g. CEA CO2 Baseline Database, IPCC, DEFRA) before any real reporting.",
+  "factors": {
+    "diesel": {"value": 2.68, "unit": "kgCO2e/L", "source": "IPCC/DEFRA-style default (illustrative)"},
+    "natural_gas": {"value": 2.0, "unit": "kgCO2e/m3", "source": "IPCC-style default (illustrative)"},
+    "grid_electricity": {"value": 0.71, "unit": "kgCO2e/kWh", "source": "Approx. Indian grid average (illustrative; confirm current CEA edition)"},
+    "residual_mix": {"value": 0.71, "unit": "kgCO2e/kWh", "source": "ASSUMPTION: residual mix = grid average (no supplier data)"},
+    "business_travel": {"value": 0.15, "unit": "kgCO2e/km", "source": "DEFRA-style average passenger factor (illustrative)"}
+  }
+}

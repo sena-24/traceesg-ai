@@ -1,0 +1,327 @@
+{
+ "extraction": [
+  {
+   "doc": "Acme_Sustainability_Report_FY2023-24.pdf",
+   "key": "energy_consumption",
+   "value": 540000,
+   "year": "2023-24",
+   "facility": null
+  },
+  {
+   "doc": "Acme_Sustainability_Report_FY2023-24.pdf",
+   "key": "water_consumption",
+   "value": 82500,
+   "year": "2023-24",
+   "facility": null
+  },
+  {
+   "doc": "Acme_Sustainability_Report_FY2023-24.pdf",
+   "key": "scope1_emissions",
+   "value": 12400,
+   "year": "2023-24",
+   "facility": null
+  },
+  {
+   "doc": "Acme_Sustainability_Report_FY2023-24.pdf",
+   "key": "scope2_location",
+   "value": 28900,
+   "year": "2023-24",
+   "facility": null
+  },
+  {
+   "doc": "Acme_Sustainability_Report_FY2023-24.pdf",
+   "key": "scope2_market",
+   "value": 21300,
+   "year": "2023-24",
+   "facility": null
+  },
+  {
+   "doc": "Acme_Sustainability_Report_FY2023-24.pdf",
+   "key": "female_employees_pct",
+   "value": 24.5,
+   "year": "2023-24",
+   "facility": null
+  },
+  {
+   "doc": "Acme_Sustainability_Report_FY2023-24.pdf",
+   "key": "total_employees",
+   "value": 4200,
+   "year": "2023-24",
+   "facility": null
+  },
+  {
+   "doc": "Acme_Sustainability_Report_FY2023-24.pdf",
+   "key": "lost_time_injuries",
+   "value": 6,
+   "year": "2023-24",
+   "facility": null
+  },
+  {
+   "doc": "Acme_Sustainability_Report_FY2023-24.pdf",
+   "key": "board_independent_pct",
+   "value": 50,
+   "year": "2023-24",
+   "facility": null
+  },
+  {
+   "doc": "Acme_Sustainability_Report_FY2023-24.pdf",
+   "key": "revenue",
+   "value": 1850,
+   "year": "2023-24",
+   "facility": null
+  },
+  {
+   "doc": "Acme_Sustainability_Report_FY2023-24.pdf",
+   "key": "energy_consumption",
+   "value": 515000,
+   "year": "2022-23",
+   "facility": null
+  },
+  {
+   "doc": "Acme_Sustainability_Report_FY2023-24.pdf",
+   "key": "scope1_emissions",
+   "value": 11900,
+   "year": "2022-23",
+   "facility": null
+  },
+  {
+   "doc": "Acme_Energy_Water_Data.xlsx",
+   "key": "energy_consumption",
+   "value": 324000,
+   "year": "2023-24",
+   "facility": "Pune Plant"
+  },
+  {
+   "doc": "Acme_Energy_Water_Data.xlsx",
+   "key": "energy_consumption",
+   "value": 309600,
+   "year": "2022-23",
+   "facility": "Pune Plant"
+  },
+  {
+   "doc": "Acme_Energy_Water_Data.xlsx",
+   "key": "energy_consumption",
+   "value": 198000,
+   "year": "2023-24",
+   "facility": "Chennai Plant"
+  },
+  {
+   "doc": "Acme_Energy_Water_Data.xlsx",
+   "key": "energy_consumption",
+   "value": 187200,
+   "year": "2022-23",
+   "facility": "Chennai Plant"
+  },
+  {
+   "doc": "Acme_Energy_Water_Data.xlsx",
+   "key": "lost_time_injuries",
+   "value": 4,
+   "year": "2023-24",
+   "facility": "Pune Plant"
+  },
+  {
+   "doc": "Acme_Energy_Water_Data.xlsx",
+   "key": "lost_time_injuries",
+   "value": 3,
+   "year": "2022-23",
+   "facility": "Pune Plant"
+  },
+  {
+   "doc": "Acme_Energy_Water_Data.xlsx",
+   "key": "lost_time_injuries",
+   "value": 2,
+   "year": "2023-24",
+   "facility": "Chennai Plant"
+  },
+  {
+   "doc": "Acme_Energy_Water_Data.xlsx",
+   "key": "lost_time_injuries",
+   "value": 2,
+   "year": "2022-23",
+   "facility": "Chennai Plant"
+  },
+  {
+   "doc": "Acme_Energy_Water_Data.xlsx",
+   "key": "water_consumption",
+   "value": 84000,
+   "year": "2023-24",
+   "facility": null
+  },
+  {
+   "doc": "Acme_Energy_Water_Data.xlsx",
+   "key": "diesel_consumption",
+   "value": 2000000,
+   "year": "2023-24",
+   "facility": null
+  },
+  {
+   "doc": "Acme_Energy_Water_Data.xlsx",
+   "key": "natural_gas",
+   "value": 3500000,
+   "year": "2023-24",
+   "facility": null
+  },
+  {
+   "doc": "Acme_Energy_Water_Data.xlsx",
+   "key": "purchased_electricity",
+   "value": 40700000,
+   "year": "2023-24",
+   "facility": null
+  },
+  {
+   "doc": "Acme_Energy_Water_Data.xlsx",
+   "key": "renewable_electricity",
+   "value": 11000000,
+   "year": "2023-24",
+   "facility": null
+  },
+  {
+   "doc": "Acme_Energy_Water_Data.xlsx",
+   "key": "business_travel",
+   "value": 5200000,
+   "year": "2023-24",
+   "facility": null
+  },
+  {
+   "doc": "Acme_Emissions_Note.docx",
+   "key": "scope1_emissions",
+   "value": 12900,
+   "year": "2023-24",
+   "facility": null
+  },
+  {
+   "doc": "Acme_Emissions_Note.docx",
+   "key": "scope2_location",
+   "value": 28900,
+   "year": "2023-24",
+   "facility": null
+  },
+  {
+   "doc": "Acme_Scanned_Waste_Note.pdf",
+   "key": "waste_generated",
+   "value": 3150,
+   "year": "2023-24",
+   "facility": null
+  }
+ ],
+ "conflicts": [
+  {
+   "key": "energy_consumption",
+   "year": "2023-24",
+   "kind": "facility_discrepancy"
+  },
+  {
+   "key": "energy_consumption",
+   "year": "2022-23",
+   "kind": "facility_discrepancy"
+  },
+  {
+   "key": "water_consumption",
+   "year": "2023-24",
+   "kind": "value_mismatch"
+  },
+  {
+   "key": "scope1_emissions",
+   "year": "2023-24",
+   "kind": "estimated_vs_actual"
+  }
+ ],
+ "questions": [
+  {
+   "q": "What was the total energy consumed by the organisation in FY2023-24?",
+   "status": "needs_review"
+  },
+  {
+   "q": "Report your total water withdrawal/consumption for FY2023-24 (kL).",
+   "status": "needs_review"
+  },
+  {
+   "q": "Provide gross direct (Scope 1) GHG emissions for FY2023-24.",
+   "status": "needs_review"
+  },
+  {
+   "q": "What are your Scope 2 market-based emissions for FY2023-24?",
+   "status": "answered",
+   "value": 21300
+  },
+  {
+   "q": "Share the percentage of women in your workforce.",
+   "status": "answered",
+   "value": 24.5
+  },
+  {
+   "q": "How many lost time injuries were recorded in the year?",
+   "status": "answered",
+   "value": 6
+  },
+  {
+   "q": "What proportion of the board comprises independent directors?",
+   "status": "answered",
+   "value": 50
+  },
+  {
+   "q": "Does the board have an ESG committee?",
+   "status": "needs_review",
+   "evidence_contains": "ESG Committee"
+  },
+  {
+   "q": "Total hazardous waste sent to landfill?",
+   "status": "unanswered"
+  },
+  {
+   "q": "How many tCO2e of Scope 3 emissions were reported?",
+   "status": "unanswered"
+  },
+  {
+   "q": "What is your Scope 2 location-based emissions figure for FY2023-24?",
+   "status": "answered",
+   "value": 28900
+  },
+  {
+   "q": "What was total energy consumption in FY2022-23?",
+   "status": "needs_review"
+  },
+  {
+   "q": "Total number of employees?",
+   "status": "answered",
+   "value": 4200
+  },
+  {
+   "q": "Describe your anti-bribery training coverage for employees.",
+   "status": "unanswered"
+  },
+  {
+   "q": "What was the total waste generated in FY2023-24 (tonnes)?",
+   "status": "answered",
+   "value": 3150
+  },
+  {
+   "q": "How much diesel was consumed in FY2023-24?",
+   "status": "answered",
+   "value": 2000000
+  }
+ ],
+ "calculations": [
+  {
+   "name": "Scope 1 emissions (calculated)",
+   "year": "2023-24",
+   "value": 12360.0
+  },
+  {
+   "name": "Scope 2 location-based (calculated)",
+   "year": "2023-24",
+   "value": 28897.0
+  },
+  {
+   "name": "Scope 2 market-based (calculated)",
+   "year": "2023-24",
+   "value": 21087.0
+  },
+  {
+   "name": "Scope 3 - business travel only (calculated)",
+   "year": "2023-24",
+   "value": 780.0
+  }
+ ],
+ "note": "SYNTHETIC dataset authored by the developer; scores measure regression on this set, not real-world accuracy."
+}
