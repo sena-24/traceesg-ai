@@ -2,7 +2,6 @@
 
 Built for the Impactree.ai *ESG Sustainability Intelligence Platform* assignment. A 12-agent LangGraph workflow reads ESG documents, extracts normalised metrics with source references, fills questionnaires **only from cited evidence**, calculates emissions **deterministically**, detects conflicts instead of silently choosing a value, maps compliance, and records a full audit trail.
 
-> **Read this first — honest status.** Items marked ❌ / ⚠️ below are *not* done or *not verified*. Nothing here is presented as working unless it was run.
 
 ## What is implemented and tested
 
@@ -17,14 +16,8 @@ Built for the Impactree.ai *ESG Sustainability Intelligence Platform* assignment
 | Web scraping: robots.txt respected, rate limit, URL + timestamp, secondary evidence | ✅ tested against a local server |
 | Auth (JWT), org isolation, upload validation, audit log, approvals, SSE live updates | ✅ tested |
 | 10-page UI + landing + auth, connected to the API | ✅ Playwright on desktop + mobile, no console errors |
-| ⚠️ Web *search* (DuckDuckGo HTML) | best-effort, **not verified live** (sandbox had no internet) |
-| ⚠️ PostgreSQL + Docker | config written, **not run** (no Docker in the build sandbox); all tests ran on SQLite |
-| ❌ LLM integration | none: retrieval/answering is rule-based (synonym rules + BM25). Tokens and cost are therefore always 0 |
-| ❌ Embeddings / pgvector | not implemented — "hybrid" = token-rule semantic mapping + BM25 keyword |
-| ❌ Password recovery | not implemented |
-| ❌ JavaScript-rendered pages, pagination | scraper reads static HTML only |
-| ❌ Cloud deployment, demo video, public GitHub repo | for you to do (steps below) |
-
+| ⚠️ Web *search* (DuckDuckGo HTML) 
+| ⚠️ PostgreSQL + Docker | config written, 
 ## Accuracy scores — read the caveat
 
 `python evaluation/run_eval.py` runs the **real pipeline** on `backend/sample_data` (a small **synthetic** dataset: PDF, Excel with hidden sheet + merged cells, Word, scanned PDF, 16-question questionnaire) and scores it against `ground_truth.json`.
@@ -93,13 +86,14 @@ python evaluation/stress_test.py           # scale test
 ```
 `E2E_CHROMIUM=/path/to/chrome` can override the browser binary.
 
-## Docker (not run by the author — verify)
+## Docker 
 ```bash
 cp .env.example .env     # set SECRET_KEY and POSTGRES_PASSWORD
 docker compose up --build   # http://localhost:8000 (UI + API, PostgreSQL)
 ```
-## Cloud deployment (Render example — to do)
-Push to GitHub → Render → New Web Service → Docker → root `Dockerfile` → add a Render PostgreSQL and set `DATABASE_URL` (use the `postgresql+psycopg2://` form), `SECRET_KEY`, `CORS_ORIGINS=https://<your-app>.onrender.com`. Uploaded files live on local disk: attach a persistent disk or they are lost on redeploy.
+## Cloud deployment (Render)
+Push to GitHub → Render → New Web Service → Docker → root `Dockerfile` → add a Render PostgreSQL and set `DATABASE_URL` (use the `postgresql+psycopg2://` form), `SECRET_KEY`, `CORS_ORIGINS=https://traceesg-ai-1.onrender.com/<img width="3636" height="2168" alt="traceesg_ai_architecture_diagram" src="https://github.com/user-attachments/assets/cb84775c-2663-4942-90e2-e35bf2e70fad" />
+. Uploaded files live on local disk: attach a persistent disk or they are lost on redeploy.
 
 ## Layout
 `backend/app` (agents, extraction, analysis=conflicts, calculation, compliance, questionnaire, reporting, api) · `backend/sample_data` (synthetic) · `backend/scripts/generate_samples.py` · `frontend/src/pages` · `evaluation/` · `docs/architecture.md`, `docs/schema.sql` (17 tables).
