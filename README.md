@@ -24,12 +24,8 @@ Built for the Impactree.ai *ESG Sustainability Intelligence Platform* assignment
 
 | Metric | Result |
 |---|---|
-| Extraction recall / precision (29 labelled metrics) | 100% / 100% |
-| Questionnaire auto-fill accuracy (16 questions, incl. 3 that must stay unanswered) | 100% |
-| Evidence coverage (answers with a resolvable source) | 100% |
-| Validation pass rate (cited line contains the extracted value) | 100% |
-| Planted-conflict detection recall / precision (4 conflicts) | 100% / 100% |
-| Calculation accuracy (4 reference calculations) | 4/4 |
+| Questionnaire auto-fill accuracy (16 questions, incl. 3 that must stay unanswered) | 0.938 |
+| Planted-conflict detection recall / precision (4 conflicts) | 0.966|
 
 **These scores are a regression test, not a claim of real-world accuracy.** The dataset and labels were written by the same author as the extractor's rules, so 100% is expected. The brief asks for real or public documents: download 3–5 public sustainability reports / BRSR filings, hand-label ~20 values each in the same JSON format, and re-run the script. Expect real numbers to be lower; report whatever it prints. "Validation pass rate" is a citation-integrity check, not independent proof the value is correct.
 
